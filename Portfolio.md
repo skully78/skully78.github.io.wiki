@@ -1,13 +1,14 @@
 # City of Sydney
 
 ## 2017 
-* [Sydney New Years Eve](https://www.sydneynewyearseve.com/) - 2012-17, Jekyll, Maps API, DatoCMS, Firebase, Contentful
-* [s94 Development calculator](http://s94-dcp.cosstaging.net.au/) - Angularjs
-* [Sydney Culture Walks App](https://www.sydneyculturewalksapp.com/) - Jekyll, Netlify
+* [Sydney New Years Eve](https://www.sydneynewyearseve.com/) - 2012-17, Jekyll, Maps API, DatoCMS, Firebase, Contentful, Zapier, Netlify
+* [s94 Development calculator](http://s94-dcp.cosstaging.net.au/) - Angularjs, AngularJS Material
+* [Sydney Culture Walks App](https://www.sydneyculturewalksapp.com/) - Jekyll, Github, Netlify
+* Art and About: Photo judging app - Cognito, Webhooks, Zaps, Firebase 
 
 ## 2016 - 2011  
-* [Customs House](https://www.sydneycustomshouse.com.au/) - Jekyll, Netlify, API
-* [Tech startups action plan](https://cityofsydney.github.io/tech-startups-action-plan/) - Github pages
+* [Customs House](https://www.sydneycustomshouse.com.au/) - Jekyll, Netlify, WhatsOn API
+* [Tech startups action plan](https://cityofsydney.github.io/tech-startups-action-plan/) - Foundation, Github pages
 * [Sydney City Banners](http://www.sydneycitybanners.com.au/) - S3 
 * [City of Sydney’s open data portal](http://data.cityofsydney.nsw.gov.au/) - CKAN Open Source data portal platform
 * [Council Meeting Archive](http://meetings.cityofsydney.nsw.gov.au/) - S3 Static site
