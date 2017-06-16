@@ -4,7 +4,7 @@
 * [Sydney New Years Eve](https://www.sydneynewyearseve.com/) - 2012-17, Jekyll, Maps API, DatoCMS, Firebase, Contentful, Zapier, Netlify
 * [s94 Development calculator](http://s94-dcp.cosstaging.net.au/) - Angularjs, AngularJS Material
 * [Sydney Culture Walks App](https://www.sydneyculturewalksapp.com/) - Jekyll, Github, Netlify
-* Art and About: Photo judging app - Cognito Forms, Webhooks, Zaps, Firebase 
+* Art and About: Photo judging app - Cognito Forms, Webhooks, Zaps, Firebase Real time DB & hosting
 
 ## 2016 - 2011  
 * [Customs House](https://www.sydneycustomshouse.com.au/) - Jekyll, Netlify, WhatsOn API
