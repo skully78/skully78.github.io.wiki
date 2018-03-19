@@ -1,19 +1,19 @@
 # City of Sydney
 
 ## 2017 
-* [Sydney New Years Eve](https://www.sydneynewyearseve.com/) - 2012-17, Jekyll, Maps API, DatoCMS, Firebase, Contentful, Zapier, Netlify
-* [s94 Development calculator](http://s94-dcp.cosstaging.net.au/) - Angularjs, AngularJS Material
+* [Sydney New Years Eve](https://www.sydneynewyearseve.com/) - 2012-17, Jekyll, DatoCMS, AngularJS ng-map, Firebase, Contentful, Zapier, Netlify
+* [s94 Development calculator](http://s94-dcp.cosstaging.net.au/) - AngularJS, AngularJS Material
 * [Sydney Culture Walks App](https://www.sydneyculturewalksapp.com/) - Jekyll, Github, Netlify
 * Art and About: Photo judging app - Cognito Forms, Webhooks, Zaps, Firebase Real time DB & hosting
 
 ## 2016 - 2011  
-* [Customs House](https://www.sydneycustomshouse.com.au/) - Jekyll, Netlify, WhatsOn API
+* [Customs House](https://www.sydneycustomshouse.com.au/) - Jekyll, Netlify, WhatsOn API, AngularJS
 * [Tech startups action plan](https://cityofsydney.github.io/tech-startups-action-plan/) - Foundation, Github pages
 * [Sydney City Banners](http://www.sydneycitybanners.com.au/) - S3 Hosting
 * [City of Sydney’s open data portal](http://data.cityofsydney.nsw.gov.au/) - CKAN Open Source data portal platform
 * [Council Meeting Archive](http://meetings.cityofsydney.nsw.gov.au/) - S3 Hosting, Foundation
 * [Green Square](http://www.cityofsydney.nsw.gov.au/vision/green-square) - Squiz Templates
-* [Sydney Food Trucks](http://www.sydneyfoodtrucks.com.au/) - Wordpress, API
+* [Sydney Food Trucks](http://www.sydneyfoodtrucks.com.au/) - Wordpress, API, Google Maps JS API
 * [Sydney's Alderman](http://www.sydneyaldermen.com.au/) - Wordpress, JS Filtering
 * [Sydney Oral Histories](http://www.sydneyoralhistories.com.au/) - Wordpress
 * [Significant Trees Register](http://trees.cityofsydney.nsw.gov.au/) - 2014, Wordpress - 'Use Of Technology' NSW Award
